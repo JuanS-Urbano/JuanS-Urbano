@@ -38,7 +38,7 @@
 | [**Editor de procesos (backend)**](https://github.com/JuanS-Urbano/editor-procesos-backend) | API REST multiempresa para modelar procesos de negocio con autenticación JWT, pruebas y despliegue en Kubernetes. | Java · Spring Boot · PostgreSQL · Docker · K8s |
 | [**Editor de procesos (frontend)**](https://github.com/JuanS-Urbano/editor-procesos-frontend) | SPA con editor visual de diagramas, gestión de roles, usuarios e historial de cambios. | Angular · TypeScript · Selenium |
 | [**CondorApp**](https://github.com/Movil-Condorapp/Movil) | App Android para descubrir destinos turísticos de Colombia (trabajo en equipo). | Kotlin · Jetpack Compose · Firebase |
-| **Plataforma de subastas (microservicios)** | Servicios Java y .NET integrados por REST y RabbitMQ detrás de NGINX con TLS y balanceo de carga. *(Código privado del equipo.)* | Java · C# · RabbitMQ · NGINX |
+| [**Plataforma de subastas (microservicios)**](https://github.com/JuanS-Urbano/sso-arquitectura-software) | Servicios Java y .NET integrados por REST y RabbitMQ detrás de NGINX con TLS y balanceo de carga. | Java · C# · RabbitMQ · NGINX |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
