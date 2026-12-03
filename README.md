@@ -22,7 +22,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🎯 Lo que busco</h3>
-      <p>💼 &nbsp;Roles como <b>desarrollador junior</b>, <b>analista de soporte de aplicaciones</b> o <b>analista de datos junior</b>.</p>
+      <p>💼 &nbsp;Roles como <b>desarrollador</b>, <b>analista de soporte de aplicaciones</b> o <b>analista de datos</b>.</p>
       <p>🌱 &nbsp;A mediano plazo, crecer hacia <b>consultoría técnica</b>, <b>arquitectura en la nube</b> e <b>integración</b>.</p>
     </td>
   </tr>
